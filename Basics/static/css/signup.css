@@ -1,0 +1,255 @@
+
+
+
+
+body {
+  background-image: url("../img/dcas.jpg");
+  background-size: cover;             
+  background-position: center;     
+  background-repeat: no-repeat;
+
+  color: whitesmoke;
+  background-attachment: fixed;
+  /* filter: blur(8px); */
+  opacity: 1.5;
+
+
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-image: url("../img/dcas.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(2px);
+  filter: brightness(0.4);
+  z-index: -1;
+  /* opacity: 1.5; */
+  
+}
+
+
+.about-header {
+  background-color:#070707;
+    margin-top: 1rem;
+    margin-left: 11rem;
+    margin-right: 11rem;
+  opacity: 0.6;
+  border-radius: 30px;
+  height: 4rem;
+  display: flex;
+  justify-content: center;
+  
+  
+}
+.about-header button{
+  background-color: #a74c17;
+}
+.about-header button:hover{
+  filter: drop-shadow(0 0 5px rgb(98, 47, 3)) brightness(2.5);
+}
+
+
+.about-header a,
+.about-header h1,
+.about-header li {
+  color: rgb(255, 249, 249) !important; 
+  font-size: 1.1rem;
+  max-width: 70%;
+}
+.login_wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* margin-top: 1rem; */
+  border-radius: 20px;
+  
+  margin-top: 2rem;
+}
+.login_content {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+
+  /* margin-top: 2.5rem; */
+ min-height: 40rem;
+ height: 100%;
+  width: 85%;
+ 
+  /* padding: 2rem; */
+  background-color: rgba(255, 255, 255, 0.05);
+  /* backdrop-filter: blur(8px); */
+
+  border-radius: 20px;
+  padding-top: 2rem;
+}
+
+
+.login_image::before {
+  content: '';
+  /* position: absolute; */
+
+  top: 0;
+   left: 0;
+  width: 100%; height: 100%;
+  background: rgba(18, 17, 17, 0.33);
+
+
+  z-index: -1;
+}
+.signup_heading{
+    margin-top: 2rem;
+
+    
+    display: flex;
+    justify-content: center;
+   font-family: 'Orbitron', sans-serif;
+font-size: 2.5rem;
+
+
+margin-bottom: 2rem;
+ color: #e37434;
+   filter: drop-shadow(0 0 5px  #e37434) brightness(1.3);  z-index: 2;
+   letter-spacing: 1.5px;
+   font-weight: 550;
+}
+
+
+.forms{
+    display: flex;
+   flex-direction: column;
+    margin-bottom: 2rem;
+    /* gap: 5rem; */
+
+}
+.signup_upper{
+        display: flex;
+    justify-content: space-between;
+    
+    margin-bottom: 2rem;
+    /* gap: 5rem; */
+}
+
+
+.signup_group label {
+    display: block; 
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #ddd;
+  margin-top: 0.8rem;
+  
+
+}
+.signup_left{
+    margin-left: 2rem;
+}
+.signup_right{
+    margin-right: 2rem;
+}
+.signup_group input {
+    display: block; 
+  padding: 0.75rem 1rem;
+width: 35rem;
+ border: none;
+  border-radius: 12px;
+  
+  
+  font-size: 1.1rem;
+   background: rgba(255, 255, 255, 0.1);
+  color: #f0f0f0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.signup_group1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.8rem;
+    font-size: 1.3rem;
+     color: #ddd;
+    
+}
+
+
+.signup_group2{
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    background: rgba(255, 255, 255, 0.1);
+    width: 28rem;
+   height: 3rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.signup_group3 label{
+ display: block; 
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  color: #ddd;
+  margin-top: 0.8rem;
+}
+.signup_group3 textarea{
+    margin-bottom: 2rem;
+     display: block; 
+  padding: 0.75rem 1rem;
+width: 35rem;
+ border: none;
+  border-radius: 12px;
+  
+  height: 5.1rem;
+  font-size: 1.1rem;
+   background: rgba(255, 255, 255, 0.1);
+  color: #f0f0f0;
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.login_button {
+  min-width: 80%;
+  padding: 0.8rem;
+  font-size: 1rem;
+display: flex;
+justify-content: center;
+align-items: center;
+place-self: center;
+  /* border-radius: ; */
+  border: none;
+  border-radius: 14px;
+  background-color:#e37434;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+
+ transition: background 0.3s ease;
+}
+
+.login_button:hover {
+
+  background-color: #a8651f;
+}
+
+.form_footer {
+  
+  margin-top: 1.8rem;
+  text-align: center;
+
+
+  font-size: 1.4rem;
+  color: #bbb;
+}
+
+.form_footer a{
+    list-style: none;
+    text-decoration: none;
+    color:#e37434;
+}

@@ -1,0 +1,164 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}My Job Gator{% endblock %}</title>
+
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+<header>
+  <div class="container">
+    <!-- Left Logo -->
+    <div class="left">
+      <img src="{% static 'img/gator.png' %}" alt="Logo">
+    </div>
+    <!-- Navigation -->
+    <div class="right">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'about' %}">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Jobs</a>
+      <span class="reg">/</span>
+      <a href="{% url 'signup' %}">Signup</a>
+      <button>+Post a Job</button>
+
+      <!-- Hamburger Icon -->
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Dropdown Menu OUTSIDE nav -->
+  <div class="dropdown-menu" id="menu">
+    <a href="{% url 'admin_login' %}"> Admin Login</a>
+    <a href="{% url 'student_login' %}"> Student Login</a>
+  </div>
+</header>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('menu').classList.toggle('show');
+  }
+
+  // Close menu when clicking outside
+  document.addEventListener('click', function(event) {
+    const menu = document.getElementById('menu');
+    const hamburger = document.querySelector('.hamburger');
+    if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+      menu.classList.remove('show');
+    }
+  });
+</script>
+
+
+  {% block navbar %}
+  {% endblock %}
+
+  <main>
+
+    {% block content %}
+    {% endblock %}
+  </main>
+
+  <!-- footer -->
+  {% block footer %}
+  <footer>
+    <div class="footer">
+      <div class="upperfooter">
+
+        <!-- Card 1/ -->
+        <div class="footercard">
+          <div class="footerheading">
+            <h1>Contact Info</h1>
+            <hr class="line">
+          </div>
+
+          <div class="contactfooter">
+            <div class="contactupper">
+              <div class="contacticon">
+                <i class="bi bi-envelope-paper animated-gradient-icon"></i>
+              </div>
+              <div class="contactinfo">
+                <p>DO YOU HAVE A QUESTION?</p>
+                <p>info@myjobgator.com</p>
+              </div>
+            </div>
+
+            <div class="contactlower">
+              <div class="contacticon">
+                <i class="bi bi-telephone-fill animated-gradient-icon"></i>
+              </div>
+              <div class="contactinfo">
+                <p>Socials Network</p>
+                <img src="{% static 'img/OIP.jpeg' %}" alt="gator" class="contact-img">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="footercard">
+          <div class="footerheading">
+            <h1>Quick Links</h1>
+            <hr class="line">
+          </div>
+          <div class="linkfooter">
+            <div class="linkleft">
+              <p>Home</p>
+              <p>Jobs</p>
+              <p>Career</p>
+            </div>
+            <div class="linkright">
+              <p>Order a Resume</p>
+              <p>Sectors</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="footercard">
+          <div class="footerheading">
+            <h1>Our Company</h1>
+            <hr class="line">
+          </div>
+          <div class="linkfooter">
+            <div class="linkleft">
+              <p>About Us</p>
+              <p>Privacy Policy</p>
+            </div>
+            <div class="linkright">
+              <p>Contact Us</p>
+              <p>Terms & Conditions</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lower Footer -->
+      <hr class="linelower">
+      <div class="lowerfooter">
+
+        <div class="lowerrleft_footer">
+          <p> Copyright 2025 My Job Gator. All rights reserved</p>
+        </div>
+        <div class="lowerright_footer">
+          <p>Terms & Conditions Privacy Policy</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  {% endblock %}
+</body>
+
+</html>

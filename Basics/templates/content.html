@@ -1,0 +1,393 @@
+{% extends 'layout.html' %}
+
+
+
+
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/main.css' %}">
+{% endblock %}
+
+{% block content %}
+<main>
+
+    <div class="page1">
+
+        <div class="heading">
+            <p class="heading-text">
+                FIND THE JOB THAT FITS YOUR LIFE
+            </p>
+
+        </div>
+        <div class="subheading">
+            <p class="subtext">
+                We offer thousands of jobs vacancies right now
+            </p>
+        </div>
+        <div class="inputs">
+            <div class="input1">
+                <input type="text" class="job-input" placeholder="Job Title, Keywords, or Company">
+            </div>
+            <div class="input2">
+                <input type="text" class="location-input" placeholder="Location">
+            </div>
+
+
+            <button class="searchbtn">SEARCH</button>
+
+        </div>
+        <div class="span">
+            Browse job offers by Category or Location
+        </div>
+
+
+    </div>
+
+    <div class="page2">
+        <div class="heading">
+            <h1 class="heading2">Find the right job Sectors</h2>
+        </div>
+
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="cardheading">
+                    <p>Software & Data</p>
+                </div>
+                <div class="cardtext">
+                    <p>121 jobs</p>
+                </div>
+                <div class="cardbutton">
+                    <button class="cardbutton">Explore Jobs→</button>
+                </div>
+
+            </div>
+
+
+            <div class="card">
+                <div class="cardheading">
+                    <p>Sales</p>
+                </div>
+                <div class="cardtext">
+                    <p>110 jobs</p>
+                </div>
+                <div class="cardbutton">
+                    <button class="cardbutton">Explore Jobs→</button>
+
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="cardheading">
+                    <p>Health & Safety</p>
+                </div>
+                <div class="cardtext">
+                    <p>200 jobs→</p>
+                </div>
+                <div class="cardbutton">
+                    <button class="cardbutton">Explore Jobs→</button>
+
+                </div>
+            </div>
+
+
+            <div class="card">
+                <div class="cardheading">
+                    <p>Admin & Office</p>
+                </div>
+                <div class="cardtext">
+                    <p>150 jobs</p>
+                </div>
+
+                <div class="cardbutton">
+                    <button class="card-btn">Explore Jobs→</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page3">
+        <div class="photocontainer">
+            <img class="careerimg" src="{% static 'img/career.jpg' %}" alt="career">
+        </div>
+        <div class="textcontainer">
+            <div class="uppercontainer">
+                <div class="upperheading">
+                    <p class="uppercontainerp">Advance your career with MyJobGator</p>
+                </div>
+                <div class="uppersubheading">
+                    <p class="uppersubheading1">
+                        Create a free account, complete your profile, and get matched with your dream job.
+                    </p>
+                </div>
+                <button class="upperbutton">
+                    GET STARTED
+                </button>
+
+            </div>
+            <div class="lowercontainer">
+                <div class="lowerleft">
+                    <div class="lowerheading">
+                        Get seen by employers
+                    </div>
+                    <div class="lowersubheading">
+                        With a complete profile,your application and profile are prompted to top employers, so you stand
+                        out.
+                    </div>
+                </div>
+                <div class="lowerright">
+                    <div class="lowerheading">
+                        Get access to top jobs first
+                    </div>
+                    <div class="lowersubheading">
+                        Sign up for job alerts and be first in line for the latest jobs that match your profile.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page4">
+        <div class="page4_heading">
+            <p class="page4_headingp">Recent listing</p>
+        </div>
+        <div class="page4_button">
+            <button class="page4_btn">EXPLORE ALL JOBS</button>
+        </div>
+    </div>
+
+
+    <div class="page5">
+        <div class="photocontainer">
+            <img class="careerimg" src="{% static 'img/job-finder.jpg' %}" alt="career">
+
+        </div>
+        <div class="textcontainer">
+            <div class="uppercontainer5">
+                <div class="upperheading5">
+                    <p class="uppercontainer5">Instant Job Finder</p>
+                </div>
+                <div class="uppersubheading5">
+                    <p class="uppersubheadingp5">
+                        At MyJobGator our job finder system updates the database every 5 minutes so you are rest assured
+                        you will be getting your Dream Job
+                    </p>
+                </div>
+                <div class="upperheading5">
+                    <p class="uppercontainerp5">
+                        Get access to top jobs first
+                    </p>
+                </div>
+                <div class="uppersubheading5">
+                    <p class="uppersubheading5">
+                        Sign up for job alerts and be first in line for the latest jobs that match your profile.
+                    </p>
+                </div>
+                <button class="upperbutton">
+                    GET STARTED
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- page6 -->
+    <div class="page6">
+        <div class="boxtext">
+            <p>LATEST NEWS</p>
+        </div>
+
+        <div class="boxheading">
+            <p>Our Latest Articles</p>
+        </div>
+
+        <div class="boxes">
+
+            <!-- BOX 1 -->
+            <div class="box">
+                <div class="boximg">
+                    <img class="careerimg" src="{% static 'img/boximg.jpg' %}" alt="career">
+                </div>
+                <div class="boxspan">
+                    <p>By: Kunlery / 2023-07-25</p>
+                </div>
+                <div class="boxquestion">
+                    How To Earn a Bachelor's Degree in Information Technology
+                </div>
+                <div class="boxanswer">
+                    Pursuing a Bachelor's Degree in Information Technology (IT) opens doors to a rewarding and dynamic
+                    career...
+                </div>
+                <button class="boxbutton">Read More →</button>
+            </div>
+
+            <!-- BOX 2 -->
+            <div class="box">
+                <div class="boximg">
+                    <img class="careerimg" src="{% static 'img/boximg.jpg' %}" alt="career">
+                </div>
+                <div class="boxspan">
+                    <p>By: Kunlery / 2023-07-25</p>
+                </div>
+                <div class="boxquestion">
+                    How To Start a Digital Ad Targeting Campaign in 6 Steps
+                </div>
+                <div class="boxanswer">
+                    Digital advertising has revolutionized the way businesses reach their target audiences. With
+                    advanced targetin ......... </div>
+                <button class="boxbutton">Read More →</button>
+            </div>
+
+            <!-- BOX 3 -->
+            <div class="box">
+                <div class="boximg">
+                    <img class="careerimg" src="{% static 'img/boximg.jpg' %}" alt="career">
+                </div>
+                <div class="boxspan">
+                    <p>By: Kunlery / 2023-07-25</p>
+                </div>
+                <div class="boxquestion">
+                    What Are the Differences Between an MBA vs. an MPH Degree?
+                </div>
+                <div class="boxanswer">
+                    Choosing a graduate degree is a significant decision that can shape your career path and open doors
+                    to various .........
+                </div>
+                <button class="boxbutton">Read More →</button>
+            </div>
+
+            <!-- BOX 4 -->
+            <div class="box">
+                <div class="boximg">
+                    <img class="careerimg" src="{% static 'img/boximg.jpg' %}" alt="career">
+                </div>
+                <div class="boxspan">
+                    <p>By: Kunlery / 2023-07-25</p>
+                </div>
+                <div class="boxquestion">
+                    Unraveling Work and Self-Worth: Focusing on the Day-to-Day
+
+                </div>
+                <div class="boxanswer">
+                    In today's fast-paced and achievement-oriented society, many of us tend to tie our self-worth to our
+                    work and .........
+                </div>
+                <button class="boxbutton">Read More →</button>
+            </div>
+
+            <!-- BOX 5 -->
+            <div class="box">
+                <div class="boximg">
+                    <img class="careerimg" src="{% static 'img/boximg.jpg' %}" alt="career">
+                </div>
+                <div class="boxspan">
+                    <p>By: Kunlery / 2023-07-25</p>
+                </div>
+                <div class="boxquestion">
+                    How To Write a Sick Out-of-Office Message (With Examples)
+                </div>
+                <div class="boxanswer">
+                    When you're feeling under the weather and need to take time off work due to illness, it's essential
+                    to set up .........
+
+
+                </div>
+                <button class="boxbutton">Read More →</button>
+            </div>
+
+            <!-- BOX 6 -->
+            <div class="box">
+                <div class="boximg">
+                    <img class="careerimg" src="{% static 'img/boximg.jpg' %}" alt="career">
+                </div>
+                <div class="boxspan">
+                    <p>By: Kunlery / 2023-07-25</p>
+                </div>
+                <div class="boxquestion">
+                    How To Make the Most of Your Time Between Jobs
+                </div>
+                <div class="boxanswer">
+                    Being in between jobs can feel like a challenging period, but it also presents a unique opportunity
+                    for person .........
+                </div>
+                <button class="boxbutton">Read More →</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- page 7 -->
+    <div class="page7">
+        <div class="floating-shapes">
+            <div class="shape triangle"></div>
+            <div class="shape circle"></div>
+            <div class="shape cross"></div>
+            <div class="shape triangle small"></div>
+            <div class="shape circle small"></div>
+        </div>
+
+        <div class="boxtext">
+            <p>LATEST NEWS</p>
+        </div>
+
+        <div class="boxheading">
+            <p>Our Latest Articles</p>
+        </div>
+        <div class="smallboxes">
+            <div class="smallbox">
+                <div class="logo-grid">
+                    <i class="fas fa-building" title="Coca-Cola"></i>
+                </div>
+            </div>
+
+
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fab fa-apple" title="Apple"></i></div>
+            </div>
+            <div class="smallbox">
+                <div class="logo-grid"><i class="bx bxl-microsoft" title="Microsoft"></i></div>
+            </div>
+
+
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fab fa-ebay" title="eBay"></i></div>
+            </div>
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fas fa-building" title="Forbes"></i></div>
+            </div>
+
+
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fas fa-university" title="Penn State"></i></div>
+            </div>
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fas fa-truck" title="UPS"></i></div>
+            </div>
+
+
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fas fa-graduation-cap" title="Georgia Tech"></i></div>
+            </div>
+
+
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fas fa-newspaper" title="The Guardian"></i></div>
+            </div>
+
+
+            <div class="smallbox">
+                <div class="logo-grid"><i class="fas fa-globe" title="HuffPost"></i></div>
+            </div>
+
+
+        </div>
+    </div>
+    </div>
+
+</main>
+
+
+{% endblock %}
+

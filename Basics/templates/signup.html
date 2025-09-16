@@ -1,0 +1,116 @@
+{% extends 'layout.html' %}
+
+{% load static %}
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/signup.css' %}">
+{% endblock %}
+
+{% block header_class %}about-header{% endblock %}
+
+{% block content %}
+<div class="login_wrapper">
+    <div class="login_content">
+        <div class="login_image">
+
+        </div>
+        <div class="signup_heading">
+            Sign Up
+
+        </div>
+        <div class="signup_subheading">
+
+        </div>
+        <form action="{% url 'signup' %}" method="post" class="forms">
+            {% csrf_token %}
+            <div class="signup_upper">
+                <div class="signup_left">
+                    <div class="signup_group">
+                        <label for="enrollment">Enter your Enrollment Number:</label>
+                        <input type="number" name="enrollmentno" id="enrollment" placeholder="Enrollment Number"
+                            required />
+                    </div>
+
+                    <div class="signup_group">
+                        <label for="fathername">Enter your Father's Name:</label>
+                        <input type="text" name="fathersname" id="fathername" placeholder="Father Name" required />
+                    </div>
+                    <div class="signup_group1">
+
+                        <label class="form_label">Select your gender:</label><br>
+                        <div class="signup_group2">
+                            <label for="gender_male">
+                                <input type="radio" id="gender_male" name="gender" value="male" required />
+                                Male
+                            </label>
+
+                            <label for="gender_female">
+                                <input type="radio" id="gender_female" name="gender" value="female" required />
+                                Female
+                            </label>
+
+                            <label for="gender_other">
+                                <input type="radio" id="gender_other" name="gender" value="other" required />
+                                Other
+                            </label>
+                        </div>
+                    </div>
+                    <div class="signup_group">
+                        <label for="coursename">Enter your Course:</label>
+                        <input type="text" name="Course" id="coursename" placeholder="Course" required />
+                    </div>
+                    <div class="signup_group">
+                        <label for="courseyear">Enter your Course Year:</label>
+                        <input type="number" name="Courseyear" id="courseyear" placeholder="Course" required />
+                    </div>
+
+                    <div class="signup_group">
+                        <label for="email">Email:</label>
+                        <input type="email" name="email" id="email" placeholder="Enter your email" required />
+                    </div>
+
+                </div>
+                <div class="signup_right">
+                    <div class="signup_group">
+                        <label for="yourname">Enter your Name:</label>
+                        <input type="text" name="name" id="yourname" placeholder="Name" required />
+                    </div>
+
+                    <div class="signup_group">
+                        <label for="mothername">Enter your Mother's Name:</label>
+                        <input type="text" name="mothersname" id="mothername" placeholder="Mother Name" required />
+                    </div>
+                    <div class="signup_group3">
+                        <label for="address">Enter your Address::</label>
+                        <textarea id="address" name="addresses" placeholder=""></textarea>
+                    </div>
+
+                    <div class="signup_group">
+                        <label for="branchname">Enter your Branch:</label>
+                        <input type="text" name="branchname" id="branchname" placeholder="Branch" required />
+                    </div>
+
+                    <div class="signup_group">
+                        <label for="contactnumber">Enter your Contact Number:</label>
+                        <input type="tel" name="contact" id="contactnumber" placeholder="Contact Number" required />
+                    </div>
+                    <div class="signup_group">
+                        <label for="passwords">Enter your Password:</label>
+                        <input type="password" name="passwords" id="passwords" placeholder="Password " required />
+                    </div>
+                </div>
+            </div>
+            <div class="signup_lower">
+
+
+                <button type="submit" class="login_button">Signup</button>
+                <div class="form_footer">
+                    <p>Already have an account? <a href="{% url 'login' %}">Login</a></p>
+                </div>
+            </div>
+        </form>
+
+    </div>
+</div>
+{% endblock %}
+
+{% block footer %}{% endblock %}

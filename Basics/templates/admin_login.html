@@ -1,0 +1,73 @@
+
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/login.css' %}">
+{% endblock %}
+
+{% block header_class %}about-header{% endblock %}
+
+{% block content %}
+<div class="login_wrapper">
+  <div class="login_content">
+    <!-- Left Side Image -->
+    <div class="login_image">
+      <img src="{% static 'img/admin_login.jpg' %}" alt="Admin login image" class="login_image" />
+    </div>
+
+    <!-- Left Text Side -->
+    <div class="login_left">
+      <div class="login_head1">
+        <img src="{% static 'img/gator.png' %}" alt="gator" class="login_head" />
+      </div>
+      <div class="login_text">
+        <pre>Welcome Admin!
+Manage Everything</pre>
+      </div>
+      <div class="login_subtext">
+        <p>Log in to manage job postings, users, and system settings with ease.</p>
+      </div>
+    </div>
+
+    <!-- Right Side Form -->
+    <div class="login_right">
+      <h2 class="form_title">Admin Login</h2>
+
+      <form action="{% url 'admin_login' %}" method="post">
+        {% csrf_token %}
+             <div class="form_group">
+          
+          <label for="username">Admin Username</label>
+          <input type="text" name="username" id="username" placeholder="Enter admin username" required />
+        </div>
+
+
+        <div class="form_group">
+          <label for="password">Password</label>
+          <input type="password" name="password" id="password" placeholder="Enter your password" required />
+        </div>
+
+        <div class="form_options">
+          <label class="remember_checkbox">
+            <input type="checkbox" name="remember"> Remember me
+          </label>
+          <a href="#" class="forgot_password">Forgot Password?</a>
+        </div>
+
+        <button type="submit" class="login_button">Login</button>
+
+        <div class="form_footer">
+          <p>Back to <a href="{% url 'home' %}">Home</a></p>
+        </div>
+           <div class="form_footer">
+          <p>Sign up <a href="{% url 'signup_admin' %}">Here</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block footer %}
+{% endblock %}
